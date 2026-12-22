@@ -1,1 +1,1 @@
-https://github.com/ajstrick81/HBO-Ads/blob/main/hbo-adguard-user-rules.txt
+https://raw.githubusercontent.com/ajstrick81/HBO-Ads/refs/heads/main/hbo-adguard-user-rules.txt
